@@ -1,0 +1,1 @@
+This file is a minimal test change to verify the pull request workflow. It does not affect product behavior.
